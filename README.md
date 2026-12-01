@@ -11,7 +11,7 @@
 Estudiante de 4.º cuatrimestre de Ingeniería en Tecnologías de la Información y Técnica en Ciencia de Datos e Información (egresada en 2025). Mi enfoque combina el desarrollo backend, el modelado de datos, los fundamentos de nube y ciberseguridad, y el desarrollo guiado por especificaciones (Spec-Driven Development).
 
 Actualmente me preparo para iniciar mi etapa de estadías profesionales, fortaleciendo arquitectura de software, seguridad en aplicaciones web y despliegue en la nube.
-Mis estadías empezarán de Abril a Julio del 2026.
+Mis estadías empezarán de Abril del 2027 a Julio del 2027.
 
 ---
 
@@ -72,6 +72,7 @@ Herramienta web para el cálculo automatizado de cotizaciones en un negocio de r
 Fourth-term Information Technology Engineering student and Data & Information Science Technician (graduated in 2025). My work focuses on backend development, data modeling, cloud and cybersecurity fundamentals, and Spec-Driven Development (SDD).
 
 I am currently preparing for my upcoming professional internship (estadías), strengthening my knowledge of software architecture, web application security, and cloud deployment.
+Interships will begin April 2027 to July 2027
 
 ---
 
