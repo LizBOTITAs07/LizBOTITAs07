@@ -11,6 +11,7 @@
 Estudiante de 4.º cuatrimestre de Ingeniería en Tecnologías de la Información y Técnica en Ciencia de Datos e Información (egresada en 2025). Mi enfoque combina el desarrollo backend, el modelado de datos, los fundamentos de nube y ciberseguridad, y el desarrollo guiado por especificaciones (Spec-Driven Development).
 
 Actualmente me preparo para iniciar mi etapa de estadías profesionales, fortaleciendo arquitectura de software, seguridad en aplicaciones web y despliegue en la nube.
+Mis estadías empezarán de Abril a Julio del 2026.
 
 ---
 
@@ -59,6 +60,7 @@ Herramienta web para el cálculo automatizado de cotizaciones en un negocio de r
 - **LinkedIn:** [linkedin.com/in/lizbeth-tolentino-ponce-41971239b](https://www.linkedin.com/in/lizbeth-tolentino-ponce-41971239b)
 - **Credly:** [credly.com/users/lizbeth-tolentino](https://www.credly.com/users/lizbeth-tolentino)
 - **GitHub:** [github.com/LizBOTITAs07](https://github.com/LizBOTITAs07)
+- **Correo:** tolentin2007@gmail.com
 
 ---
 ---
@@ -118,3 +120,4 @@ Web tool designed to automate price quotes for an event furniture rental busines
 - **LinkedIn:** [linkedin.com/in/lizbeth-tolentino-ponce-41971239b](https://www.linkedin.com/in/lizbeth-tolentino-ponce-41971239b)
 - **Credly:** [credly.com/users/lizbeth-tolentino](https://www.credly.com/users/lizbeth-tolentino)
 - **GitHub:** [github.com/LizBOTITAs07](https://github.com/LizBOTITAs07)
+- **Email:** tolentin2007@gmail.com
