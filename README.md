@@ -59,8 +59,7 @@ Herramienta web para el cálculo automatizado de cotizaciones en un negocio de r
 
 - **LinkedIn:** [linkedin.com/in/lizbeth-tolentino-ponce-41971239b](https://www.linkedin.com/in/lizbeth-tolentino-ponce-41971239b)
 - **Credly:** [credly.com/users/lizbeth-tolentino](https://www.credly.com/users/lizbeth-tolentino)
-- **GitHub:** [github.com/LizBOTITAs07](https://github.com/LizBOTITAs07)
-- **Correo:** tolentin2007@gmail.com
+
 
 ---
 ---
@@ -120,5 +119,4 @@ Web tool designed to automate price quotes for an event furniture rental busines
 
 - **LinkedIn:** [linkedin.com/in/lizbeth-tolentino-ponce-41971239b](https://www.linkedin.com/in/lizbeth-tolentino-ponce-41971239b)
 - **Credly:** [credly.com/users/lizbeth-tolentino](https://www.credly.com/users/lizbeth-tolentino)
-- **GitHub:** [github.com/LizBOTITAs07](https://github.com/LizBOTITAs07)
-- **Email:** tolentin2007@gmail.com
+
